@@ -1,5 +1,8 @@
 # Lumbridge detail pass
 
+> Historical. This version of the website was replaced on December 22, 2026.
+> See [site/README.md](../site/README.md) for the current one.
+
 Follow-up to the accepted scroll introduction, completed on 12 September 2026.
 Base: `1b03b07`; branch: `codex/scroll-into-lumbridge`.
 

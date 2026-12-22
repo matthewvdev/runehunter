@@ -1,5 +1,8 @@
 # A small hunt in a living Lumbridge
 
+> Historical. This version of the website was replaced on December 22, 2026.
+> See [site/README.md](../site/README.md) for the current one.
+
 Historical release notes. The walkable demo was superseded on 12 September 2026
 by [Scroll into Lumbridge](SCROLL-INTO-LUMBRIDGE.md).
 

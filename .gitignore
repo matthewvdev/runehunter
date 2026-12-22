@@ -24,3 +24,7 @@ runehunter-dash.py
 .runehunter-dash.json.tmp
 strip-dev-tooling.patch
 __pycache__/
+
+# website build tools and scratch files (site/README.md)
+site/node_modules/
+site/town/.bake/

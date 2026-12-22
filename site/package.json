@@ -1,0 +1,16 @@
+{
+  "name": "runehunter-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "town": "node town/build.mjs",
+    "build": "node build.mjs",
+    "pictures": "node pictures.mjs",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0",
+    "three": "0.188.0"
+  }
+}

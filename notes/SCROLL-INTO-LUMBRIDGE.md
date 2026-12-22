@@ -1,5 +1,8 @@
 # Scroll into Lumbridge
 
+> Historical. This version of the website was replaced on December 22, 2026.
+> See [site/README.md](../site/README.md) for the current one.
+
 The subsequent [Lumbridge detail pass](LUMBRIDGE-DETAIL-PASS.md) records the latest
 scenery, lighting, refreshed captures, and validation measurements.
 

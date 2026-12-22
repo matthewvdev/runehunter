@@ -1,5 +1,8 @@
 # RuneHunter website V1 hero
 
+> Historical. This version of the website was replaced on December 22, 2026.
+> See [site/README.md](../site/README.md) for the current one.
+
 Historical handoff for hero commit `21fa6bf`. The walkable adventure supersedes
 the scrolling-world behavior below; see [Lumbridge adventure](LUMBRIDGE-ADVENTURE.md)
 for the current implementation, validation, and release status.
