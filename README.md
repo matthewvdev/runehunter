@@ -157,7 +157,7 @@ Release announcements go out in [the Discord](https://runehunter.gg/discord) fir
 - **FAQ:** [`docs/FAQ.md`](docs/FAQ.md)
 - **Integration API:** [`docs/integration-api.md`](docs/integration-api.md)
 - **Discord:** [runehunter.gg/discord](https://runehunter.gg/discord)
-- **Bugs and creature requests:** the Discord, or GitHub issues
+- **Bugs and creature requests:** the Discord, or [GitHub issues](https://github.com/matthewvdev/runehunter/issues)
 
 ---
 

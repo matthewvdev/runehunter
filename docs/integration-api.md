@@ -267,4 +267,4 @@ Feedback on these ideas is welcome while the API is being designed.
 
 ---
 
-*Discuss the draft in [GitHub issues](https://github.com/VibingThroughLife/runehunter/issues).*
+*Discuss the draft in [GitHub issues](https://github.com/matthewvdev/runehunter/issues).*

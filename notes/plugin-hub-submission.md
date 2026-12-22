@@ -41,7 +41,7 @@ merged → hub build runs → plugin appears in the in-client Plugin Hub
 - [ ] **`runelite-plugin.properties`** in the repo root:
       ```properties
       displayName=RuneHunter
-      author=<your handle>
+      author=matthewvdev
       description=Catch miniature OSRS creatures hidden in the 3D world
       tags=collection,creatures,minigame,companion,pets,catch
       plugins=com.runehunter.RuneHunterPlugin
@@ -114,7 +114,7 @@ This is the highest-leverage 20 minutes in the whole process. The reviewer's job
 2. Fork `runelite/plugin-hub`.
 3. New branch. Create `plugins/runehunter` (no extension) containing exactly:
    ```
-   repository=https://github.com/<you>/runehunter.git
+   repository=https://github.com/matthewvdev/runehunter.git
    commit=<40-char hash>
    ```
 4. Commit, push, open a PR against `runelite/plugin-hub` master.

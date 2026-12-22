@@ -18,7 +18,7 @@ Orbs, the catch currency, drop from normal NPC kills. Your regular grind *is* th
 
 **Not on the Plugin Hub yet.** The public source is v0.8.0 beta. The core game is implemented, with hardening and playtesting still in progress. RuneHunter has not been submitted to the Plugin Hub, and there is no confirmed release date.
 
-You can inspect or build the [source on GitHub](https://github.com/VibingThroughLife/runehunter). Release announcements will appear in the [Discord](https://runehunter.gg/discord). The website's V1 release does not change the plugin's availability.
+You can inspect or build the [source on GitHub](https://github.com/matthewvdev/runehunter). Release announcements will appear in the [Discord](https://runehunter.gg/discord). The website's V1 release does not change the plugin's availability.
 
 ### Is this a separate game?
 
@@ -63,7 +63,7 @@ It's obviously Pokémon-inspired, and we're not going to pretend otherwise. But 
 
 ### Who are you?
 
-One OSRS player, **VibingThroughLife**. Not a studio, not a company. Someone who has played this game for years and wanted a reason to walk around parts of Gielinor that stopped mattering a long time ago.
+One OSRS player, [**matthewvdev**](https://github.com/matthewvdev). Not a studio, not a company. Someone who has played this game for years and wanted a reason to walk around parts of Gielinor that stopped mattering a long time ago.
 
 RuneHunter started as "what if a tiny Dharok was hiding behind Lumbridge castle" and turned into 87 creatures, real-time prayer-flick battles, and a trophy room.
 
@@ -147,7 +147,7 @@ Yes, public repository, BSD 2-Clause licensed, which is what the Plugin Hub requ
 
 ### How do I report a bug or request a creature?
 
-The [Discord](https://runehunter.gg/discord) is the fastest route, and GitHub issues work just as well if you'd rather not use Discord. Include your RuneLite version, what you were doing, and a screenshot if it's visual. Creature requests are genuinely welcome, and the roster expands in waves.
+The [Discord](https://runehunter.gg/discord) is the fastest route, and [GitHub issues](https://github.com/matthewvdev/runehunter/issues) work just as well if you'd rather not use Discord. Include your RuneLite version, what you were doing, and a screenshot if it's visual. Creature requests are genuinely welcome, and the roster expands in waves.
 
 ---
 
